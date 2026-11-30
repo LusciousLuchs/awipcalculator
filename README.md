@@ -7,7 +7,7 @@ A single-file web app for running the economy and tank production of the nation 
 ## Getting it
 
 - **Latest:** download [`index.html`](index.html) (on its page, press the download button) and open it in your browser.
-- **A specific version:** every release is kept in [`versions/`](versions/) as `AWIP-Production-vX.Y.html`. Each version is also tagged (`v6.17` and so on).
+- **A specific version:** every release is kept in [`versions/`](versions/) as `AWIP-Production-vX.Y.html`.
 
 Open the file from your computer, not from a website preview: Discord webhooks and Google Sheets only work from a copy you run yourself (or from GitHub Pages, below).
 
