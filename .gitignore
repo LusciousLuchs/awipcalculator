@@ -1,0 +1,4 @@
+# Campaign saves and exports stay off GitHub: they can hold Discord webhooks.
+*.json
+*.gs
+.DS_Store
